@@ -2,7 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/prateeksharmai28/prateeksharmai28/main/profile/hero-banner.png?v=3" alt="Prateek Sharma — BTech CSE (AI & ML)" width="100%"/>
 
-🎓 BTech CSE (AI &amp; ML) &nbsp;·&nbsp; 🌍 India
 
 </div>
 
@@ -10,7 +9,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Prateek Sharma** — a BTech CSE (AI &amp; ML) student based in India.
+Hi, I'm **Prateek Sharma** — a BTech CSE (AI &amp; ML) student🎓 based in 🌍India.
 
 I love coding, designing, and building hands-on projects, especially with AI.
 

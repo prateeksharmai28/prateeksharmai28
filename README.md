@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/prateeksharmai28/prateeksharmai28/main/profile/hero-banner.png" alt="Prateek Sharma — BTech CSE (AI & ML), KR Mangalam University" width="100%"/>
+<img src="https://raw.githubusercontent.com/prateeksharmai28/prateeksharmai28/main/profile/hero-banner.png" alt="Prateek Sharma — BTech CSE (AI & ML)" width="100%"/>
 
-🎓 BTech CSE (AI &amp; ML) &nbsp;·&nbsp; 🏫 KR Mangalam University &nbsp;·&nbsp; 🌍 India
+🎓 BTech CSE (AI &amp; ML) &nbsp;·&nbsp; 🌍 India
 
 </div>
 
@@ -10,7 +10,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Prateek Sharma** — a BTech CSE (AI &amp; ML) student at KR Mangalam University, based in India.
+Hi, I'm **Prateek Sharma** — a BTech CSE (AI &amp; ML) student based in India.
 
 I love coding, designing, and building hands-on projects, especially with AI.
 

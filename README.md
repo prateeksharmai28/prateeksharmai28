@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/prateeksharmai28/prateeksharmai28/main/profile/hero-banner.png?v=2" alt="Prateek Sharma — BTech CSE (AI & ML)" width="100%"/>
+<img src="https://raw.githubusercontent.com/prateeksharmai28/prateeksharmai28/main/profile/hero-banner.png?v=3" alt="Prateek Sharma — BTech CSE (AI & ML)" width="100%"/>
 
 🎓 BTech CSE (AI &amp; ML) &nbsp;·&nbsp; 🌍 India
 
